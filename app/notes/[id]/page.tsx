@@ -4,7 +4,7 @@ import {
   QueryClient,
 } from "@tanstack/react-query";
 import { fetchNoteById } from "../../../lib/api";
-ietails.client";
+import NoteDetailsClient from "./NoteDetails.client"
 
 export default async function NoteDetailsPage({
   params,
